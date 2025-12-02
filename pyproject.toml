@@ -1,12 +1,50 @@
 [project]
 name = "fastapi-template-uv"
 version = "0.1.0"
-description = "Add your description here"
+description = "A modern, production-ready FastAPI template using UV package manager for fast dependency management and Python 3.13. Features include structured logging with Loguru, CORS support, Supabase integration, and Docker deployment."
 readme = "README.md"
 requires-python = ">=3.13"
-dependencies = [
-    "fastapi[standard]>=0.115.12",
-    "loguru>=0.7.3",
-    "supabase>=2.17.0",
-    "uvicorn>=0.35.0",
+authors = [
+    { name = "Victor Tong", email = "victor@budgetapp.works" }
 ]
+maintainers = [
+    { name = "Victor Tong", email = "victor@budgetapp.works" }
+]
+license = { text = "Apache-2.0" }
+keywords = [
+    "fastapi",
+    "uv",
+    "uvicorn",
+    "api",
+    "rest",
+    "python",
+    "supabase",
+    "loguru",
+    "docker",
+    "template"
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.13",
+    "Framework :: FastAPI",
+    "Topic :: Internet :: WWW/HTTP :: HTTP Servers",
+    "Topic :: Software Development :: Libraries :: Application Frameworks",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+# Core dependencies for the FastAPI application
+dependencies = [
+    "fastapi[standard]>=0.115.12",  # Modern web framework with built-in validation, serialization, and async support
+    "loguru>=0.7.3",                 # Simplified logging with beautiful console output and file rotation
+    "supabase>=2.17.0",              # Backend-as-a-Service client for database and authentication
+    "uvicorn>=0.35.0",               # Lightning-fast ASGI server implementation
+]
+
+[project.urls]
+Homepage = "https://github.com/your-username/fastapi_template_uv"
+Documentation = "https://github.com/your-username/fastapi_template_uv#readme"
+Repository = "https://github.com/your-username/fastapi_template_uv.git"
+Issues = "https://github.com/your-username/fastapi_template_uv/issues"
